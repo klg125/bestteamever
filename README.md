@@ -1,1 +1,13 @@
 # bestteamever
+
+Morning updates are one file per ticker per morning: `<TICKER>/<M.D.YY>.md`.
+
+- [RBLX](RBLX/)
+- [DUOL](DUOL/)
+- [META](META/)
+- [SPCX](SPCX/)
+- [GOOGL](GOOGL/)
+- [TKO](TKO/)
+- [WMT](WMT/)
+- [RDDT](RDDT/)
+- [CPNG](CPNG/)
