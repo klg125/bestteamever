@@ -16,3 +16,4 @@ Morning updates are one file per ticker per morning: `<TICKER>/<M.D.YY>.md`.
 - [EXPE](EXPE/)
 - [PINS](PINS/)
 - [SNAP](SNAP/)
+- [W](W/)
