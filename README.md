@@ -21,3 +21,4 @@ Morning updates are one file per ticker per morning: `<TICKER>/<M.D.YY>.md`.
 - [FWONK](FWONK/)
 - [AAPL](AAPL/) — deep-dive research notes
 - [LINKEDIN](LINKEDIN/) — LinkedIn digests; READTHROUGHS/ holds weekly management readthroughs (what tracked execs reacted to, commented on and followed)
+- [AI-THEMATIC](AI-THEMATIC/): daily AI thematic briefs
